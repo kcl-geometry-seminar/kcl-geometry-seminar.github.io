@@ -143,11 +143,11 @@ I will talk about Deligne's finiteness theorem, and about a conjecture of Simpso
 
 Speaker:&nbsp; **Kaito Xie** (HKU)
 
-Title:&nbsp; TBD
+Title:&nbsp; Total positivity and regular CW complex
 
 
 
-Abstract:&nbsp; TBD
+Abstract:&nbsp; The theory of total positivity explores semi-algebraic subsets with fruitful Lie-theoretic interpretations. These subsets often admit cell decompositions which notably endow them with the structure of regular CW complexes. In this talk, I will present recent joint work with Xuhua He, in which we model the double flag variety and the wonderful group compactification using certain Kac--Moody flag varieties, and establish the regularity theorem for their totally nonnegative parts. This work confirms conjectures of Fomin--Zelevinsky and Galashin--Karp--Lam.
 
 ---------------------------------------------------------
 <br />
